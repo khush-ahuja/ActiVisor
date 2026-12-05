@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ActiVisor</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+    img { width: 100%; border-radius: 8px; background: #222; }
+    .signs { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>ActiVisor</h1>
+  <p>Sign in front of the camera. Recognised signs appear in the orange bar.</p>
+  <img src="{{ url_for('video_feed') }}" alt="Webcam feed with recognised signs">
+  <p class="signs">Signs: {{ signs | join(', ') }}</p>
+</body>
+</html>
